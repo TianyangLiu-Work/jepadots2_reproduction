@@ -1,0 +1,11 @@
+{
+  "checked_utc": "2026-12-26T09:14:46.332622+00:00",
+  "scope": "training",
+  "passed": false,
+  "error": "ValueError: Full training is not complete",
+  "files_sha256": {
+    "/home/tyliu/humanoidRobots/scripts/audit_completed_run.py": "15e36773c987b4fa793a3a959d86e5a01a0f231fcf2ac1d63f9e4caed2d846fc",
+    "outputs/runs/libero_independent_v1/run.json": "64fbff157053fd3e4acdc2d3f5546fbec6cb46b138bd887d8832ac890e41bec8",
+    "outputs/runs/libero_independent_v1/completion.json": "fe4d3322ecc1d1b891ceabe7a809908fa33f1caaaa9fa382392147c0019a5806"
+  }
+}

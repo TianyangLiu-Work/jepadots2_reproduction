@@ -1,0 +1,19 @@
+[robosuite WARNING] No private macro file found! (macros.py:53)
+[robosuite WARNING] It is recommended to use a private macro file (macros.py:54)
+[robosuite WARNING] To setup, run: python /home/tyliu/humanoidRobots/.venv/lib/python3.11/site-packages/robosuite/scripts/setup_macros.py (macros.py:55)
+Gym has been unmaintained since 2022 and does not support NumPy 2.0 amongst other critical functionality.
+Please upgrade to Gymnasium, the maintained drop-in replacement of Gym, or contact the authors of your software and request that they upgrade.
+Users of this version of Gym should be able to simply replace 'import gym' with 'import gymnasium as gym' in the vast majority of cases.
+See the migration guide at https://gymnasium.farama.org/introduction/migration_guide/ for additional information.
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+{"offset": -4, "rgb_mae": [5.846211751302083, 15.168802897135416], "joint_error": 0.08280013028930244, "ee_error": 0.021013509930934204}
+{"offset": -3, "rgb_mae": [5.541605631510417, 12.7626953125], "joint_error": 0.07116235299564888, "ee_error": 0.018444014792573182}
+{"offset": -2, "rgb_mae": [4.951029459635417, 11.277384440104166], "joint_error": 0.05730929538453955, "ee_error": 0.01502741724420309}
+{"offset": -1, "rgb_mae": [4.172119140625, 8.807637532552084], "joint_error": 0.04070244387063693, "ee_error": 0.010774327800392225}
+{"offset": 0, "rgb_mae": [2.8900146484375, 5.462320963541667], "joint_error": 0.021204771986027326, "ee_error": 0.005660213595941155}
+{"offset": 1, "rgb_mae": [1.29278564453125, 1.9995930989583333], "joint_error": 0.0, "ee_error": 0.0002411853188466484}
+{"offset": 2, "rgb_mae": [3.365234375, 6.9617919921875], "joint_error": 0.021627803596961925, "ee_error": 0.006983441050458672}
+{"offset": 3, "rgb_mae": [5.190144856770833, 10.016459147135416], "joint_error": 0.043445748225649616, "ee_error": 0.014675360049882125}
+{"offset": 4, "rgb_mae": [6.543131510416667, 12.717997233072916], "joint_error": 0.06664432762227945, "ee_error": 0.02358004186601903}
+{"mode": "replay_action_from_previous_state", "rgb_mae": [2.8761393229166665, 9.473673502604166], "joint_error": 0.012157622657836153}
+camera_parameters [('agentview', [0.658613, 0.0, 1.61035], [0.6380176868456837, 0.3048498503724138, 0.3048498503724138, 0.6380176868456837]), ('robot0_eye_in_hand', [0.05, 0.0, 0.0], [0.0, 0.7071067811865475, 0.7071067811865475, 0.0])]

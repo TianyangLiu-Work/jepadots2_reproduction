@@ -1,0 +1,139 @@
+{
+  "task": "pick_up_the_black_bowl_between_the_plate_and_the_ramekin_and_place_it_on_the_plate",
+  "image_convention": "opengl",
+  "camera_errors": {
+    "agentview_rgb": {
+      "mae": 4.5963134765625,
+      "vertical_flip_mae": 58.493733723958336
+    },
+    "eye_in_hand_rgb": {
+      "mae": 10.416666666666666,
+      "vertical_flip_mae": 73.06168619791667
+    }
+  },
+  "observations": {
+    "robot0_joint_pos": [
+      7
+    ],
+    "robot0_joint_pos_cos": [
+      7
+    ],
+    "robot0_joint_pos_sin": [
+      7
+    ],
+    "robot0_joint_vel": [
+      7
+    ],
+    "robot0_eef_pos": [
+      3
+    ],
+    "robot0_eef_quat": [
+      4
+    ],
+    "robot0_gripper_qpos": [
+      2
+    ],
+    "robot0_gripper_qvel": [
+      2
+    ],
+    "agentview_image": [
+      128,
+      128,
+      3
+    ],
+    "agentview_segmentation_instance": [
+      128,
+      128,
+      1
+    ],
+    "robot0_eye_in_hand_image": [
+      128,
+      128,
+      3
+    ],
+    "robot0_eye_in_hand_segmentation_instance": [
+      128,
+      128,
+      1
+    ],
+    "akita_black_bowl_1_pos": [
+      3
+    ],
+    "akita_black_bowl_1_quat": [
+      4
+    ],
+    "akita_black_bowl_1_to_robot0_eef_pos": [
+      3
+    ],
+    "akita_black_bowl_1_to_robot0_eef_quat": [
+      4
+    ],
+    "akita_black_bowl_2_pos": [
+      3
+    ],
+    "akita_black_bowl_2_quat": [
+      4
+    ],
+    "akita_black_bowl_2_to_robot0_eef_pos": [
+      3
+    ],
+    "akita_black_bowl_2_to_robot0_eef_quat": [
+      4
+    ],
+    "cookies_1_pos": [
+      3
+    ],
+    "cookies_1_quat": [
+      4
+    ],
+    "cookies_1_to_robot0_eef_pos": [
+      3
+    ],
+    "cookies_1_to_robot0_eef_quat": [
+      4
+    ],
+    "glazed_rim_porcelain_ramekin_1_pos": [
+      3
+    ],
+    "glazed_rim_porcelain_ramekin_1_quat": [
+      4
+    ],
+    "glazed_rim_porcelain_ramekin_1_to_robot0_eef_pos": [
+      3
+    ],
+    "glazed_rim_porcelain_ramekin_1_to_robot0_eef_quat": [
+      4
+    ],
+    "plate_1_pos": [
+      3
+    ],
+    "plate_1_quat": [
+      4
+    ],
+    "plate_1_to_robot0_eef_pos": [
+      3
+    ],
+    "plate_1_to_robot0_eef_quat": [
+      4
+    ],
+    "robot0_proprio-state": [
+      39
+    ],
+    "object-state": [
+      70
+    ]
+  },
+  "instances": {
+    "akita_black_bowl_1": 1,
+    "akita_black_bowl_2": 2,
+    "cookies_1": 3,
+    "glazed_rim_porcelain_ramekin_1": 4,
+    "plate_1": 5,
+    "wooden_cabinet_1": 6,
+    "flat_stove_1": 7,
+    "MountedPanda0": 8
+  },
+  "step_completed": true,
+  "reward": 0.0,
+  "done": false
+}

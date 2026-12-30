@@ -1,0 +1,58 @@
+{
+  "run": "outputs/runs/libero_independent_v1",
+  "evaluation": "outputs/eval/libero_independent_v1",
+  "jobs": [
+    {
+      "stage": "train_1",
+      "id": "3129"
+    },
+    {
+      "stage": "train_resume",
+      "id": "3130"
+    },
+    {
+      "stage": "representation_audit",
+      "id": "3136"
+    },
+    {
+      "stage": "evaluate_1",
+      "id": "3131"
+    },
+    {
+      "stage": "evaluate_resume_1",
+      "id": "3132"
+    },
+    {
+      "stage": "evaluate_resume_2",
+      "id": "3133"
+    },
+    {
+      "stage": "goal_switch",
+      "id": "3134"
+    },
+    {
+      "stage": "final_audit",
+      "id": "3137",
+      "depends_on": "3134",
+      "dependency_kind": "afterany"
+    },
+    {
+      "stage": "final_report",
+      "id": "3135",
+      "depends_on": "3137",
+      "dependency_kind": "afterany",
+      "gpushare": 1
+    }
+  ],
+  "handoff": {
+    "from_job": "3129",
+    "to_job": "3130",
+    "step": 2534,
+    "signal": "USR1",
+    "purpose": "verified graceful mid-epoch resume"
+  },
+  "all_jobs_completed": true,
+  "verified_complete_utc": "2026-12-27T06:43:38.242293+00:00",
+  "completion_audit": "outputs/artifacts/completion_audit.json",
+  "accounting": "outputs/artifacts/slurm_accounting.json"
+}

@@ -1,0 +1,7 @@
+{"event": "ready", "adapter": 2252032, "physical": 311040, "readout": 674752, "joint": 4562503, "regularizer": 0, "qwen_lora": 4325376, "trainable_total": 12125703, "gpu": "NVIDIA RTX PRO 6000 Blackwell Workstation Edition"}
+/data/conda_envs/superweight/lib/python3.11/contextlib.py:105: FutureWarning: `torch.backends.cuda.sdp_kernel()` is deprecated. In the future, this context manager will be removed. Please see `torch.nn.attention.sdpa_kernel()` for the new context manager, with updated signature.
+  self.gen = func(*args, **kwds)
+{"step": 1, "epoch": 1, "loss": 3.8144783973693848, "prediction": 0.3271810710430145, "flow": 2.467188835144043, "subspace": 25.502708435058594, "region": 0.0, "region_roles": 0, "grad_norm": 3.305546522140503, "seconds": 7.729495072038844, "elapsed_seconds": 8.369076287024654, "lr": 8e-08}
+{"step": 2, "epoch": 1, "loss": 3.8439440727233887, "prediction": 0.3309680223464966, "flow": 2.492910385131836, "subspace": 25.50164794921875, "region": 0.0, "region_roles": 0, "grad_norm": 3.0584208965301514, "seconds": 5.93035034800414, "elapsed_seconds": 14.300684105954133, "lr": 1.6e-07}
+{"step": 3, "epoch": 1, "loss": 3.889413833618164, "prediction": 0.32496604323387146, "flow": 2.5389373302459717, "subspace": 25.63776206970215, "region": 0.0, "region_roles": 0, "grad_norm": 3.4439048767089844, "seconds": 5.8286490929313, "elapsed_seconds": 20.129686633939855, "lr": 2.4e-07}
+{"event": "finished", "step": 3, "scheduled_steps": 15000, "complete_training_schedule": false}

@@ -1,0 +1,23 @@
+{
+  "paper": {
+    "url": "https://arxiv.org/pdf/2612.36972v1",
+    "sha256": "839b26f28df7add5c40b5befc2d027514624cd7fcae340b33a3b20f94bf4d5e9"
+  },
+  "repositories": [
+    {
+      "path": "references/JEPA_WAM",
+      "commit": "8bfe3b31a79da57fb217fe10d0e1dc3b282b1c07",
+      "url": "https://github.com/SpriteWithoutIce/JEPA_WAM.git"
+    },
+    {
+      "path": "references/LIBERO",
+      "commit": "8f1084e3132a39270c3a13ebe37270a43ece2a01",
+      "url": "https://github.com/Lifelong-Robot-Learning/LIBERO.git"
+    },
+    {
+      "path": "references/lewam",
+      "commit": "dd36038b8930ca439c2d3c7d4d92f81f1caf6c18",
+      "url": "https://github.com/MinghaoFu/lewam.git"
+    }
+  ]
+}

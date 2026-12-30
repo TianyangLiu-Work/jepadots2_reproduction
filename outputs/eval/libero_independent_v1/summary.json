@@ -1,0 +1,26 @@
+{
+  "trials": 4000,
+  "successes": 3400,
+  "success_rate": 0.85,
+  "requested_trials": 4000,
+  "requested_protocol_complete": true,
+  "paper_protocol_complete": true,
+  "suites": {
+    "libero_spatial": {
+      "trials": 1000,
+      "successes": 892
+    },
+    "libero_object": {
+      "trials": 1000,
+      "successes": 986
+    },
+    "libero_goal": {
+      "trials": 1000,
+      "successes": 892
+    },
+    "libero_10": {
+      "trials": 1000,
+      "successes": 630
+    }
+  }
+}

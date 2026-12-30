@@ -1,0 +1,17 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "jepadots2-reproduction"
+version = "0.1.0"
+description = "Independent, paper-based reproduction of JEPA Dots 2"
+requires-python = ">=3.11"
+dependencies = ["torch>=2.2", "numpy>=1.26,<2", "h5py>=3.10", "PyYAML>=6", "Pillow>=10"]
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src"]

@@ -1,0 +1,591 @@
+{
+  "checkpoint_sha256": "c3365c38e6787a4c8108f9355860ea1266918ee08d8caa143d39c82964a04143",
+  "checkpoint_step": 13750,
+  "validation_windows": 160,
+  "split_sha256": "8dc16f15d943f5e7911dd2d19e8fda76ec8e7e8c1c9adbcbfff92249af2daa1b",
+  "visual_before_proprioception": true,
+  "groups": {
+    "previous/external": {
+      "samples": 160,
+      "dimensions": 192,
+      "mean_norm": 0.8792976493216719,
+      "mean_dimension_std": 0.644214845923852,
+      "covariance_trace": 84.10292694979883,
+      "effective_rank": 9.988020792763706,
+      "participation_rank": 8.631378919366504,
+      "sample_rank_limit": 159,
+      "subspaces": [
+        {
+          "samples": 160,
+          "dimensions": 24,
+          "mean_norm": 0.41174397787032996,
+          "mean_dimension_std": 1.0290274309640335,
+          "covariance_trace": 26.367943295334552,
+          "effective_rank": 8.974820230607792,
+          "participation_rank": 7.839327872873318,
+          "sample_rank_limit": 24
+        },
+        {
+          "samples": 160,
+          "dimensions": 24,
+          "mean_norm": 0.4275222800116557,
+          "mean_dimension_std": 1.0261486539777056,
+          "covariance_trace": 25.923876532085313,
+          "effective_rank": 9.116675883735654,
+          "participation_rank": 7.86543225121759,
+          "sample_rank_limit": 24
+        },
+        {
+          "samples": 160,
+          "dimensions": 24,
+          "mean_norm": 0.43175461168446694,
+          "mean_dimension_std": 1.024591684361888,
+          "covariance_trace": 26.126727889747293,
+          "effective_rank": 8.994290605235516,
+          "participation_rank": 7.785137590195992,
+          "sample_rank_limit": 24
+        },
+        {
+          "samples": 160,
+          "dimensions": 24,
+          "mean_norm": 0.41309698846770043,
+          "mean_dimension_std": 1.0341268762523543,
+          "covariance_trace": 26.469941733570444,
+          "effective_rank": 9.12020625654054,
+          "participation_rank": 7.870708938923317,
+          "sample_rank_limit": 24
+        },
+        {
+          "samples": 160,
+          "dimensions": 24,
+          "mean_norm": 0.3928631400431482,
+          "mean_dimension_std": 1.0280427798513994,
+          "covariance_trace": 26.189691677255134,
+          "effective_rank": 9.12040212688016,
+          "participation_rank": 7.880849862225535,
+          "sample_rank_limit": 24
+        },
+        {
+          "samples": 160,
+          "dimensions": 24,
+          "mean_norm": 0.388524711134163,
+          "mean_dimension_std": 1.0133243427899428,
+          "covariance_trace": 25.777587368751185,
+          "effective_rank": 9.263588530989889,
+          "participation_rank": 8.045353708439007,
+          "sample_rank_limit": 24
+        },
+        {
+          "samples": 160,
+          "dimensions": 24,
+          "mean_norm": 0.4072575702940426,
+          "mean_dimension_std": 1.021133895142069,
+          "covariance_trace": 25.862443539431336,
+          "effective_rank": 9.2862008522579,
+          "participation_rank": 8.073641093420708,
+          "sample_rank_limit": 24
+        },
+        {
+          "samples": 160,
+          "dimensions": 24,
+          "mean_norm": 0.4015209616417077,
+          "mean_dimension_std": 1.0175820583237751,
+          "covariance_trace": 26.08762340278992,
+          "effective_rank": 8.940897125621364,
+          "participation_rank": 7.838958094746937,
+          "sample_rank_limit": 24
+        }
+      ]
+    },
+    "previous/wrist": {
+      "samples": 160,
+      "dimensions": 192,
+      "mean_norm": 0.7953477904288254,
+      "mean_dimension_std": 0.6529245556101473,
+      "covariance_trace": 86.3071845782858,
+      "effective_rank": 10.68465802580916,
+      "participation_rank": 9.445336248484848,
+      "sample_rank_limit": 159,
+      "subspaces": [
+        {
+          "samples": 160,
+          "dimensions": 24,
+          "mean_norm": 0.3601552687502492,
+          "mean_dimension_std": 1.041553638551795,
+          "covariance_trace": 26.792726072186436,
+          "effective_rank": 9.61468176584744,
+          "participation_rank": 8.707739348171248,
+          "sample_rank_limit": 24
+        },
+        {
+          "samples": 160,
+          "dimensions": 24,
+          "mean_norm": 0.35253884622736675,
+          "mean_dimension_std": 1.0367862399380607,
+          "covariance_trace": 26.532593796291152,
+          "effective_rank": 9.844192811603952,
+          "participation_rank": 8.920504563887187,
+          "sample_rank_limit": 24
+        },
+        {
+          "samples": 160,
+          "dimensions": 24,
+          "mean_norm": 0.33378472166538387,
+          "mean_dimension_std": 1.0257167221900467,
+          "covariance_trace": 26.120918320156473,
+          "effective_rank": 9.759031303509955,
+          "participation_rank": 8.728807109560943,
+          "sample_rank_limit": 24
+        },
+        {
+          "samples": 160,
+          "dimensions": 24,
+          "mean_norm": 0.3308512000316006,
+          "mean_dimension_std": 1.0428013732394403,
+          "covariance_trace": 26.602801582720243,
+          "effective_rank": 9.752387736801797,
+          "participation_rank": 8.733938679657696,
+          "sample_rank_limit": 24
+        },
+        {
+          "samples": 160,
+          "dimensions": 24,
+          "mean_norm": 0.2876466389643786,
+          "mean_dimension_std": 1.033322259443899,
+          "covariance_trace": 26.3305539791197,
+          "effective_rank": 9.711826162154015,
+          "participation_rank": 8.743411228167771,
+          "sample_rank_limit": 24
+        },
+        {
+          "samples": 160,
+          "dimensions": 24,
+          "mean_norm": 0.324569293444238,
+          "mean_dimension_std": 1.0310199293707198,
+          "covariance_trace": 26.358167351906864,
+          "effective_rank": 9.715859936843827,
+          "participation_rank": 8.705965686612695,
+          "sample_rank_limit": 24
+        },
+        {
+          "samples": 160,
+          "dimensions": 24,
+          "mean_norm": 0.3445165583642816,
+          "mean_dimension_std": 1.0424171754608071,
+          "covariance_trace": 26.7123145836987,
+          "effective_rank": 9.879768710994858,
+          "participation_rank": 8.888741977774723,
+          "sample_rank_limit": 24
+        },
+        {
+          "samples": 160,
+          "dimensions": 24,
+          "mean_norm": 0.3219840830325845,
+          "mean_dimension_std": 1.0252799892118383,
+          "covariance_trace": 26.231456714724853,
+          "effective_rank": 9.538537432232623,
+          "participation_rank": 8.664833989912157,
+          "sample_rank_limit": 24
+        }
+      ]
+    },
+    "current/external": {
+      "samples": 160,
+      "dimensions": 192,
+      "mean_norm": 0.8871799578174259,
+      "mean_dimension_std": 0.6465509119829543,
+      "covariance_trace": 84.74045154643471,
+      "effective_rank": 9.958113027698396,
+      "participation_rank": 8.579443259791834,
+      "sample_rank_limit": 159,
+      "subspaces": [
+        {
+          "samples": 160,
+          "dimensions": 24,
+          "mean_norm": 0.41801705568881975,
+          "mean_dimension_std": 1.0330984955245748,
+          "covariance_trace": 26.590506514710377,
+          "effective_rank": 8.945945260179984,
+          "participation_rank": 7.792648690824674,
+          "sample_rank_limit": 24
+        },
+        {
+          "samples": 160,
+          "dimensions": 24,
+          "mean_norm": 0.4328570292031872,
+          "mean_dimension_std": 1.0307308629911802,
+          "covariance_trace": 26.155427228582774,
+          "effective_rank": 9.073380277579009,
+          "participation_rank": 7.796373608003401,
+          "sample_rank_limit": 24
+        },
+        {
+          "samples": 160,
+          "dimensions": 24,
+          "mean_norm": 0.435497180348425,
+          "mean_dimension_std": 1.0289515621762142,
+          "covariance_trace": 26.357085643590594,
+          "effective_rank": 8.955539152762759,
+          "participation_rank": 7.724008222304153,
+          "sample_rank_limit": 24
+        },
+        {
+          "samples": 160,
+          "dimensions": 24,
+          "mean_norm": 0.41747990225054077,
+          "mean_dimension_std": 1.0383552029406362,
+          "covariance_trace": 26.691911863971754,
+          "effective_rank": 9.083179856567858,
+          "participation_rank": 7.812682837750558,
+          "sample_rank_limit": 24
+        },
+        {
+          "samples": 160,
+          "dimensions": 24,
+          "mean_norm": 0.39730509771567835,
+          "mean_dimension_std": 1.0324180524773776,
+          "covariance_trace": 26.41800675498581,
+          "effective_rank": 9.085263178440165,
+          "participation_rank": 7.822248417242469,
+          "sample_rank_limit": 24
+        },
+        {
+          "samples": 160,
+          "dimensions": 24,
+          "mean_norm": 0.39168833568573524,
+          "mean_dimension_std": 1.016659010832558,
+          "covariance_trace": 25.97312486218646,
+          "effective_rank": 9.232293466624844,
+          "participation_rank": 7.9894749254129795,
+          "sample_rank_limit": 24
+        },
+        {
+          "samples": 160,
+          "dimensions": 24,
+          "mean_norm": 0.41427011610364545,
+          "mean_dimension_std": 1.0253557291565267,
+          "covariance_trace": 26.08151446422483,
+          "effective_rank": 9.253123044094773,
+          "participation_rank": 8.017713979042663,
+          "sample_rank_limit": 24
+        },
+        {
+          "samples": 160,
+          "dimensions": 24,
+          "mean_norm": 0.40510791820473235,
+          "mean_dimension_std": 1.0217440564144546,
+          "covariance_trace": 26.31365671864796,
+          "effective_rank": 8.908575900670174,
+          "participation_rank": 7.784481178776784,
+          "sample_rank_limit": 24
+        }
+      ]
+    },
+    "current/wrist": {
+      "samples": 160,
+      "dimensions": 192,
+      "mean_norm": 0.7694771407396326,
+      "mean_dimension_std": 0.6510013160398213,
+      "covariance_trace": 85.80493176731042,
+      "effective_rank": 10.697516687177151,
+      "participation_rank": 9.4665761066833,
+      "sample_rank_limit": 159,
+      "subspaces": [
+        {
+          "samples": 160,
+          "dimensions": 24,
+          "mean_norm": 0.33164796188787204,
+          "mean_dimension_std": 1.0386917826599154,
+          "covariance_trace": 26.63619696462291,
+          "effective_rank": 9.61475506382214,
+          "participation_rank": 8.70416192023589,
+          "sample_rank_limit": 24
+        },
+        {
+          "samples": 160,
+          "dimensions": 24,
+          "mean_norm": 0.3321996809304439,
+          "mean_dimension_std": 1.0335148016284859,
+          "covariance_trace": 26.375094831842286,
+          "effective_rank": 9.858668564416453,
+          "participation_rank": 8.94370226003178,
+          "sample_rank_limit": 24
+        },
+        {
+          "samples": 160,
+          "dimensions": 24,
+          "mean_norm": 0.3178117938828546,
+          "mean_dimension_std": 1.0236141545043023,
+          "covariance_trace": 26.003576636393618,
+          "effective_rank": 9.750623359809541,
+          "participation_rank": 8.71159355188707,
+          "sample_rank_limit": 24
+        },
+        {
+          "samples": 160,
+          "dimensions": 24,
+          "mean_norm": 0.31605740357270706,
+          "mean_dimension_std": 1.039592125075739,
+          "covariance_trace": 26.44529630522586,
+          "effective_rank": 9.770924568338854,
+          "participation_rank": 8.766811423600785,
+          "sample_rank_limit": 24
+        },
+        {
+          "samples": 160,
+          "dimensions": 24,
+          "mean_norm": 0.2685475575596067,
+          "mean_dimension_std": 1.0307495270088562,
+          "covariance_trace": 26.188934302392965,
+          "effective_rank": 9.716795889206892,
+          "participation_rank": 8.751259079626095,
+          "sample_rank_limit": 24
+        },
+        {
+          "samples": 160,
+          "dimensions": 24,
+          "mean_norm": 0.30718723687149674,
+          "mean_dimension_std": 1.0278937798532968,
+          "covariance_trace": 26.222582923519834,
+          "effective_rank": 9.727664126721766,
+          "participation_rank": 8.727508399643442,
+          "sample_rank_limit": 24
+        },
+        {
+          "samples": 160,
+          "dimensions": 24,
+          "mean_norm": 0.3237023626444746,
+          "mean_dimension_std": 1.03867439007008,
+          "covariance_trace": 26.530849178331955,
+          "effective_rank": 9.899181570552452,
+          "participation_rank": 8.9256346978333,
+          "sample_rank_limit": 24
+        },
+        {
+          "samples": 160,
+          "dimensions": 24,
+          "mean_norm": 0.3008793269922225,
+          "mean_dimension_std": 1.0224623565817834,
+          "covariance_trace": 26.089372383494133,
+          "effective_rank": 9.54819520147887,
+          "participation_rank": 8.676107149637012,
+          "sample_rank_limit": 24
+        }
+      ]
+    },
+    "future/external": {
+      "samples": 159,
+      "dimensions": 192,
+      "mean_norm": 0.9079178553795175,
+      "mean_dimension_std": 0.649171925713594,
+      "covariance_trace": 85.49979856404622,
+      "effective_rank": 9.925149837445712,
+      "participation_rank": 8.529164294906707,
+      "sample_rank_limit": 158,
+      "subspaces": [
+        {
+          "samples": 159,
+          "dimensions": 24,
+          "mean_norm": 0.435151384165306,
+          "mean_dimension_std": 1.037420430178436,
+          "covariance_trace": 26.85202294380077,
+          "effective_rank": 8.9089107593778,
+          "participation_rank": 7.731633593108512,
+          "sample_rank_limit": 24
+        },
+        {
+          "samples": 159,
+          "dimensions": 24,
+          "mean_norm": 0.44751481297705725,
+          "mean_dimension_std": 1.0366567070903436,
+          "covariance_trace": 26.4571854699815,
+          "effective_rank": 9.015355130378627,
+          "participation_rank": 7.705990901137849,
+          "sample_rank_limit": 24
+        },
+        {
+          "samples": 159,
+          "dimensions": 24,
+          "mean_norm": 0.4513518371439344,
+          "mean_dimension_std": 1.0351490769294662,
+          "covariance_trace": 26.68385867069181,
+          "effective_rank": 8.89663509800591,
+          "participation_rank": 7.6235716557742155,
+          "sample_rank_limit": 24
+        },
+        {
+          "samples": 159,
+          "dimensions": 24,
+          "mean_norm": 0.4352107781050698,
+          "mean_dimension_std": 1.0449548288742943,
+          "covariance_trace": 27.01800929502437,
+          "effective_rank": 9.023608351509274,
+          "participation_rank": 7.714693561968096,
+          "sample_rank_limit": 24
+        },
+        {
+          "samples": 159,
+          "dimensions": 24,
+          "mean_norm": 0.4086486836353234,
+          "mean_dimension_std": 1.0362698688726277,
+          "covariance_trace": 26.66552454276362,
+          "effective_rank": 9.044307070340276,
+          "participation_rank": 7.752328428952957,
+          "sample_rank_limit": 24
+        },
+        {
+          "samples": 159,
+          "dimensions": 24,
+          "mean_norm": 0.40545298655919804,
+          "mean_dimension_std": 1.0207356753506218,
+          "covariance_trace": 26.20970886381258,
+          "effective_rank": 9.198925938790227,
+          "participation_rank": 7.942312838861161,
+          "sample_rank_limit": 24
+        },
+        {
+          "samples": 159,
+          "dimensions": 24,
+          "mean_norm": 0.42873801474345696,
+          "mean_dimension_std": 1.0306892391128424,
+          "covariance_trace": 26.36242429297876,
+          "effective_rank": 9.21807750603091,
+          "participation_rank": 7.970866321410398,
+          "sample_rank_limit": 24
+        },
+        {
+          "samples": 159,
+          "dimensions": 24,
+          "mean_norm": 0.416011762552928,
+          "mean_dimension_std": 1.0273887591723418,
+          "covariance_trace": 26.639555719993133,
+          "effective_rank": 8.864144934598386,
+          "participation_rank": 7.703679874586068,
+          "sample_rank_limit": 24
+        }
+      ]
+    },
+    "future/wrist": {
+      "samples": 159,
+      "dimensions": 192,
+      "mean_norm": 0.786487854942334,
+      "mean_dimension_std": 0.6490401904405809,
+      "covariance_trace": 85.28921832320918,
+      "effective_rank": 10.704185113477738,
+      "participation_rank": 9.45886467685051,
+      "sample_rank_limit": 158,
+      "subspaces": [
+        {
+          "samples": 159,
+          "dimensions": 24,
+          "mean_norm": 0.3415088467781568,
+          "mean_dimension_std": 1.0353888099264874,
+          "covariance_trace": 26.457734408283454,
+          "effective_rank": 9.606882201512056,
+          "participation_rank": 8.679955293665888,
+          "sample_rank_limit": 24
+        },
+        {
+          "samples": 159,
+          "dimensions": 24,
+          "mean_norm": 0.34072275327173024,
+          "mean_dimension_std": 1.0299604424023263,
+          "covariance_trace": 26.214589012873617,
+          "effective_rank": 9.85745995469978,
+          "participation_rank": 8.932613885397696,
+          "sample_rank_limit": 24
+        },
+        {
+          "samples": 159,
+          "dimensions": 24,
+          "mean_norm": 0.3395656107018638,
+          "mean_dimension_std": 1.0215787719513605,
+          "covariance_trace": 25.86840856685069,
+          "effective_rank": 9.75231386064665,
+          "participation_rank": 8.700009850086106,
+          "sample_rank_limit": 24
+        },
+        {
+          "samples": 159,
+          "dimensions": 24,
+          "mean_norm": 0.33336559625666207,
+          "mean_dimension_std": 1.0371942283898792,
+          "covariance_trace": 26.31079646448767,
+          "effective_rank": 9.773611426492561,
+          "participation_rank": 8.767758505335854,
+          "sample_rank_limit": 24
+        },
+        {
+          "samples": 159,
+          "dimensions": 24,
+          "mean_norm": 0.2893786221270217,
+          "mean_dimension_std": 1.0275360154440516,
+          "covariance_trace": 26.024099923298863,
+          "effective_rank": 9.70901416121638,
+          "participation_rank": 8.730176267010433,
+          "sample_rank_limit": 24
+        },
+        {
+          "samples": 159,
+          "dimensions": 24,
+          "mean_norm": 0.31920090608745083,
+          "mean_dimension_std": 1.0246600760983133,
+          "covariance_trace": 26.10082937818445,
+          "effective_rank": 9.71579889708194,
+          "participation_rank": 8.700319300634064,
+          "sample_rank_limit": 24
+        },
+        {
+          "samples": 159,
+          "dimensions": 24,
+          "mean_norm": 0.33580810309618037,
+          "mean_dimension_std": 1.0342229950090038,
+          "covariance_trace": 26.342004909196277,
+          "effective_rank": 9.90452795647629,
+          "participation_rank": 8.921023614255484,
+          "sample_rank_limit": 24
+        },
+        {
+          "samples": 159,
+          "dimensions": 24,
+          "mean_norm": 0.3124480342204572,
+          "mean_dimension_std": 1.0194306438552616,
+          "covariance_trace": 25.942162925199632,
+          "effective_rank": 9.534459168848205,
+          "participation_rank": 8.641284119410896,
+          "sample_rank_limit": 24
+        }
+      ]
+    }
+  },
+  "prediction_errors": {
+    "external": {
+      "samples": 159,
+      "model_mse": 0.0023081277031451464,
+      "persistence_mse": 0.003162172855809331,
+      "shuffled_controls_mse": 0.005136508960276842,
+      "validation_mean_constant_mse": 0.44251078367233276,
+      "mse_over_constant": 0.005215980690889225
+    },
+    "wrist": {
+      "samples": 159,
+      "model_mse": 0.006423711311072111,
+      "persistence_mse": 0.006311348173767328,
+      "shuffled_controls_mse": 0.00905130710452795,
+      "validation_mean_constant_mse": 0.4414208233356476,
+      "mse_over_constant": 0.01455235224865604
+    }
+  },
+  "task_noise_time_invariance_max_abs": 0.0,
+  "grouped_sigreg": {
+    "observed": 4.028893947601318,
+    "standard_gaussian_reference": 1.0374782085418701,
+    "constant_zero_reference": 64.19358825683594
+  },
+  "notes": [
+    "Same held-out windows used for checkpoint selection; diagnostic only.",
+    "SIGReg uses all valid held-out examples per camera/time, not training minibatches.",
+    "The constant reference is the validation-set mean, an optimistic diagnostic reference.",
+    "Shuffled controls can include unchanged entries; this is not an independent causal intervention."
+  ]
+}

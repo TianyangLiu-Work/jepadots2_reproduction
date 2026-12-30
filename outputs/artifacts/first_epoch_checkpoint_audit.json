@@ -1,0 +1,12 @@
+{
+  "checkpoint": "outputs/runs/libero_independent_v1/first_epoch.pt",
+  "step": 250,
+  "best_validation_flow": 1.6060214519500733,
+  "training_config_verified": true,
+  "parameters_finite": true,
+  "input_fingerprints_match": true,
+  "checkpoint_bytes": 146071579,
+  "checkpoint_sha256": "8cfc290c5704de05cb9fea7011ffa8b6410f97f4fca781fa3d5e996453dd76af",
+  "lora_tensors": 192,
+  "nonzero_lora_b_tensors": 96
+}

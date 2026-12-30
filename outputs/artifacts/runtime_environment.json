@@ -1,0 +1,28 @@
+{
+  "recorded_utc": "2026-12-27T06:34:43.042292+00:00",
+  "python": "3.11.6 | packaged by conda-forge | (main, Oct  3 2023, 10:40:35) [GCC 12.3.0]",
+  "python_executable": "/home/tyliu/humanoidRobots/.venv/bin/python",
+  "isolated_virtual_environment": true,
+  "platform": "Linux-5.15.0-208-generic-x86_64-with-glibc2.35",
+  "packages": {
+    "torch": "2.11.0+cu128",
+    "torchvision": "0.26.0+cu128",
+    "transformers": "4.57.6",
+    "peft": "0.18.0",
+    "numpy": "1.26.4",
+    "mujoco": "3.3.2",
+    "robosuite": "1.4.1",
+    "robomimic": "0.3.0",
+    "h5py": "3.16.0",
+    "pytest": "9.2.0"
+  },
+  "torch_cuda_runtime": "12.8",
+  "gpus": [
+    {
+      "name": "NVIDIA RTX PRO 6000 Blackwell Workstation Edition",
+      "driver_version": "580.196.07",
+      "total_memory_mib": 97887
+    }
+  ],
+  "allocation_note": "Shared GPU, one gpushare slot per experiment job; elapsed times are wall-clock durations."
+}

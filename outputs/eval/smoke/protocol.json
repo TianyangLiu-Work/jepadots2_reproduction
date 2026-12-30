@@ -1,0 +1,21 @@
+{
+  "checkpoint": "outputs/runs/preflight_full_batch/last.pt",
+  "out": "outputs/eval/smoke",
+  "suites": [
+    "libero_goal"
+  ],
+  "task_ids": [
+    0
+  ],
+  "starts": 1,
+  "seeds": [
+    0
+  ],
+  "max_steps": 2,
+  "warmup_steps": 10,
+  "save_video": false,
+  "checkpoint_sha256": "f14a5b8bca13bcaf111e1e9ef585e1136b6c67857af2bd349de2398591522360",
+  "checkpoint_step": 3,
+  "seed_rule": "base_seed + task_id * 1000 + start_id",
+  "image_convention": "opengl"
+}

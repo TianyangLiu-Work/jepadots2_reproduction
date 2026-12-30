@@ -1,0 +1,20 @@
+{
+  "checked_utc": "2026-12-25T17:17:51.451070+00:00",
+  "checkpoint": "outputs/runs/libero_independent_v1/quarter_training.pt",
+  "checkpoint_sha256": "ead17235129694eac109c45a7d68e342c329b0ced42b627f62caa5c173af2735",
+  "checkpoint_step": 3750,
+  "last_observed_step": 3758,
+  "updates_continuous": true,
+  "all_logged_losses_and_gradients_finite": true,
+  "validation_epochs": 15,
+  "windows_per_validation": 160,
+  "best_validation": {
+    "event": "validation",
+    "step": 3750,
+    "flow": 0.5730871677398681,
+    "windows": 160
+  },
+  "checkpoint_parameters_finite": true,
+  "input_fingerprints_match": true,
+  "median_recent_step_seconds": 6.101681485015433
+}

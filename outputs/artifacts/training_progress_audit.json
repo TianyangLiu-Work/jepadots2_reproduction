@@ -1,0 +1,36 @@
+{
+  "checked_utc": "2026-12-26T07:46:36.785617+00:00",
+  "checkpoint": "outputs/runs/libero_independent_v1/epoch50_training.pt",
+  "checkpoint_sha256": "1e0f9bfc348a32b47221e5523ea82284044833dcc39cfeb65a54aa01ea6d64b2",
+  "checkpoint_step": 12500,
+  "last_observed_step": 12513,
+  "updates_continuous": true,
+  "all_logged_losses_and_gradients_finite": true,
+  "validation_epochs": 50,
+  "windows_per_validation": 160,
+  "last_validation": {
+    "event": "validation",
+    "step": 12500,
+    "flow": 0.4964201271533966,
+    "windows": 160
+  },
+  "best_validation": {
+    "event": "validation",
+    "step": 12250,
+    "flow": 0.49222308993339536,
+    "windows": 160
+  },
+  "best_checkpoint": "outputs/runs/libero_independent_v1/epoch50_best.pt",
+  "best_checkpoint_sha256": "74463e43e0f76590a99f531252c898c857aa014ef3e03e8d228723dfa327ee48",
+  "best_checkpoint_matches_validation": true,
+  "checkpoint_parameters_finite": true,
+  "input_fingerprints_match": true,
+  "current_config_matches": true,
+  "selected_validation_windows_sha256": "9bd36fc437b99785c4eb0914de7a08616d50e42b30eaec2f8a07d9f2bd88aa1f",
+  "median_recent_step_seconds": 6.060544717474841,
+  "estimated_remaining_update_hours": 4.186826308988869,
+  "learning_rates": [
+    7.94350072253916e-06,
+    1.588700144507832e-06
+  ]
+}

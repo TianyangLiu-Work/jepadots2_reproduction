@@ -1,0 +1,12 @@
+{
+  "checked_utc": "2026-12-26T12:02:34.765035+00:00",
+  "passed": true,
+  "representation": {
+    "validation_windows": 160,
+    "all_checks_passed": true
+  },
+  "files_sha256": {
+    "outputs/eval/libero_independent_v1_representation/summary.json": "15f309db9d76319213a51d81c8c00b6dc93d6291983efdf98709e1485b556818",
+    "outputs/eval/libero_independent_v1_representation/latents.npz": "efd3a061a5e28f14cc7f7c4666756b6cbe01ab8b80852043e8b97f80c80fa4fa"
+  }
+}

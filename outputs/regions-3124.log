@@ -1,0 +1,44 @@
+[robosuite WARNING] No private macro file found! (macros.py:53)
+[robosuite WARNING] It is recommended to use a private macro file (macros.py:54)
+[robosuite WARNING] To setup, run: python /home/tyliu/humanoidRobots/.venv/lib/python3.11/site-packages/robosuite/scripts/setup_macros.py (macros.py:55)
+Gym has been unmaintained since 2022 and does not support NumPy 2.0 amongst other critical functionality.
+Please upgrade to Gymnasium, the maintained drop-in replacement of Gym, or contact the authors of your software and request that they upgrade.
+Users of this version of Gym should be able to simply replace 'import gym' with 'import gymnasium as gym' in the vast majority of cases.
+See the migration guide at https://gymnasium.farama.org/introduction/migration_guide/ for additional information.
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+{"task": "pick_up_the_black_bowl_between_the_plate_and_the_ramekin_and_place_it_on_the_plate", "demo": "demo_49", "instants": 60, "supervised_roles": 120, "verified_views": 120}
+{"task": "pick_up_the_black_bowl_between_the_plate_and_the_ramekin_and_place_it_on_the_plate", "demo": "demo_11", "instants": 120, "supervised_roles": 240, "verified_views": 240}
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+{"task": "pick_up_the_black_bowl_from_table_center_and_place_it_on_the_plate", "demo": "demo_23", "instants": 180, "supervised_roles": 360, "verified_views": 360}
+{"task": "pick_up_the_black_bowl_from_table_center_and_place_it_on_the_plate", "demo": "demo_11", "instants": 240, "supervised_roles": 480, "verified_views": 480}
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+{"task": "pick_up_the_black_bowl_in_the_top_drawer_of_the_wooden_cabinet_and_place_it_on_the_plate", "demo": "demo_4", "instants": 300, "supervised_roles": 600, "verified_views": 600}
+{"task": "pick_up_the_black_bowl_in_the_top_drawer_of_the_wooden_cabinet_and_place_it_on_the_plate", "demo": "demo_29", "instants": 360, "supervised_roles": 720, "verified_views": 720}
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+{"task": "pick_up_the_black_bowl_next_to_the_cookie_box_and_place_it_on_the_plate", "demo": "demo_42", "instants": 420, "supervised_roles": 840, "verified_views": 840}
+{"task": "pick_up_the_black_bowl_next_to_the_cookie_box_and_place_it_on_the_plate", "demo": "demo_41", "instants": 480, "supervised_roles": 960, "verified_views": 960}
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+{"task": "pick_up_the_black_bowl_next_to_the_plate_and_place_it_on_the_plate", "demo": "demo_5", "instants": 540, "supervised_roles": 1080, "verified_views": 1080}
+{"task": "pick_up_the_black_bowl_next_to_the_plate_and_place_it_on_the_plate", "demo": "demo_38", "instants": 600, "supervised_roles": 1200, "verified_views": 1200}
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+{"task": "pick_up_the_black_bowl_next_to_the_ramekin_and_place_it_on_the_plate", "demo": "demo_1", "instants": 660, "supervised_roles": 1320, "verified_views": 1320}
+{"task": "pick_up_the_black_bowl_next_to_the_ramekin_and_place_it_on_the_plate", "demo": "demo_39", "instants": 720, "supervised_roles": 1440, "verified_views": 1440}
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+{"task": "pick_up_the_black_bowl_on_the_cookie_box_and_place_it_on_the_plate", "demo": "demo_8", "instants": 780, "supervised_roles": 1560, "verified_views": 1560}
+{"task": "pick_up_the_black_bowl_on_the_cookie_box_and_place_it_on_the_plate", "demo": "demo_14", "instants": 840, "supervised_roles": 1680, "verified_views": 1680}
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+{"task": "pick_up_the_black_bowl_on_the_ramekin_and_place_it_on_the_plate", "demo": "demo_46", "instants": 900, "supervised_roles": 1800, "verified_views": 1800}
+{"task": "pick_up_the_black_bowl_on_the_ramekin_and_place_it_on_the_plate", "demo": "demo_30", "instants": 960, "supervised_roles": 1920, "verified_views": 1920}
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+{"task": "pick_up_the_black_bowl_on_the_stove_and_place_it_on_the_plate", "demo": "demo_13", "instants": 1020, "supervised_roles": 2040, "verified_views": 2040}
+{"task": "pick_up_the_black_bowl_on_the_stove_and_place_it_on_the_plate", "demo": "demo_0", "instants": 1080, "supervised_roles": 2160, "verified_views": 2160}
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+{"task": "pick_up_the_black_bowl_on_the_wooden_cabinet_and_place_it_on_the_plate", "demo": "demo_36", "instants": 1140, "supervised_roles": 2280, "verified_views": 2280}
+{"task": "pick_up_the_black_bowl_on_the_wooden_cabinet_and_place_it_on_the_plate", "demo": "demo_48", "instants": 1200, "supervised_roles": 2400, "verified_views": 2400}
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+{"task": "pick_up_the_alphabet_soup_and_place_it_in_the_basket", "demo": "demo_18", "instants": 1260, "supervised_roles": 2519, "verified_views": 2517}
+{"task": "pick_up_the_alphabet_soup_and_place_it_in_the_basket", "demo": "demo_46", "instants": 1320, "supervised_roles": 2639, "verified_views": 2634}
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+{"task": "pick_up_the_bbq_sauce_and_place_it_in_the_basket", "demo": "demo_26", "instants": 1380, "supervised_roles": 2759, "verified_views": 2754}
+{"task": "pick_up_the_bbq_sauce_and_place_it_in_the_basket", "demo": "demo_46", "instants": 1440, "supervised_roles": 2879, "verified_views": 2874}
+{"provenance": "independently_generated_not_author_annotations", "tasks": 12, "demonstrations": 24, "instants": 1440, "supervised_roles": 2879, "verified_views": 2874, "total_views": 2880, "max_view_mae": 3.0, "max_pose_error": 1e-05, "replay_alignment": "states[t+1], reverse last Euler position integration for RGB", "split_sha256": "8dc16f15d943f5e7911dd2d19e8fda76ec8e7e8c1c9adbcbfff92249af2daa1b"}

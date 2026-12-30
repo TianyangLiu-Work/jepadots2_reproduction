@@ -1,0 +1,24 @@
+{
+  "from_job": "3129",
+  "to_job": "3130",
+  "checkpoint_step": 2534,
+  "first_resumed_update": {
+    "step": 2535,
+    "epoch": 11,
+    "loss": 0.8088219165802002,
+    "prediction": 0.009111152030527592,
+    "flow": 0.6335239410400391,
+    "subspace": 4.154666900634766,
+    "region": 1.1026864967789152e-06,
+    "region_roles": 2,
+    "grad_norm": 1.7370444536209106,
+    "seconds": 7.829484082059935,
+    "elapsed_seconds": 8.516171150957234,
+    "gpu_peak_gib": 11.480842113494873,
+    "lr": 9.786377306031807e-05
+  },
+  "step_sequence_continuous": true,
+  "checkpoint": "outputs/runs/libero_independent_v1/handoff_2534.pt",
+  "checkpoint_sha256": "027044271d53c0e9591941749c0383eb69d13a8d488f617af7f4eb0b4d9f45be",
+  "saved_best_validation_flow": 0.6194830656051635
+}

@@ -1,0 +1,4 @@
+  File "/home/tyliu/humanoidRobots/scripts/train.py", line 62
+    if Path(path).name != "policy.py"]}
+    ^^
+SyntaxError: invalid syntax

@@ -1,0 +1,19 @@
+[robosuite WARNING] No private macro file found! (macros.py:53)
+[robosuite WARNING] It is recommended to use a private macro file (macros.py:54)
+[robosuite WARNING] To setup, run: python /home/tyliu/humanoidRobots/.venv/lib/python3.11/site-packages/robosuite/scripts/setup_macros.py (macros.py:55)
+Gym has been unmaintained since 2022 and does not support NumPy 2.0 amongst other critical functionality.
+Please upgrade to Gymnasium, the maintained drop-in replacement of Gym, or contact the authors of your software and request that they upgrade.
+Users of this version of Gym should be able to simply replace 'import gym' with 'import gymnasium as gym' in the vast majority of cases.
+See the migration guide at https://gymnasium.farama.org/introduction/migration_guide/ for additional information.
+/data/conda_envs/superweight/lib/python3.11/contextlib.py:105: FutureWarning: `torch.backends.cuda.sdp_kernel()` is deprecated. In the future, this context manager will be removed. Please see `torch.nn.attention.sdpa_kernel()` for the new context manager, with updated signature.
+  self.gen = func(*args, **kwds)
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+{"id": "libero_goal/0/0/0", "suite": "libero_goal", "task_id": 0, "task": "open_the_middle_drawer_of_the_cabinet", "base_seed": 0, "start_id": 0, "success": false, "steps": 4, "seconds": 12.862491077976301}
+{"id": "libero_goal/0/0/1", "suite": "libero_goal", "task_id": 0, "task": "open_the_middle_drawer_of_the_cabinet", "base_seed": 0, "start_id": 1, "success": false, "steps": 4, "seconds": 11.278351949062198}
+{"id": "libero_goal/0/0/2", "suite": "libero_goal", "task_id": 0, "task": "open_the_middle_drawer_of_the_cabinet", "base_seed": 0, "start_id": 2, "success": false, "steps": 4, "seconds": 9.715603503049351}
+{"id": "libero_goal/0/0/3", "suite": "libero_goal", "task_id": 0, "task": "open_the_middle_drawer_of_the_cabinet", "base_seed": 0, "start_id": 3, "success": false, "steps": 4, "seconds": 8.12306350003928}
+{"id": "libero_goal/0/0/4", "suite": "libero_goal", "task_id": 0, "task": "open_the_middle_drawer_of_the_cabinet", "base_seed": 0, "start_id": 4, "success": false, "steps": 4, "seconds": 6.5599509710446}
+{"id": "libero_goal/0/0/5", "suite": "libero_goal", "task_id": 0, "task": "open_the_middle_drawer_of_the_cabinet", "base_seed": 0, "start_id": 5, "success": false, "steps": 4, "seconds": 5.046658284030855}
+{"id": "libero_goal/0/0/6", "suite": "libero_goal", "task_id": 0, "task": "open_the_middle_drawer_of_the_cabinet", "base_seed": 0, "start_id": 6, "success": false, "steps": 4, "seconds": 3.628282607998699}
+{"id": "libero_goal/0/0/7", "suite": "libero_goal", "task_id": 0, "task": "open_the_middle_drawer_of_the_cabinet", "base_seed": 0, "start_id": 7, "success": false, "steps": 4, "seconds": 2.2300753549207}
+{"trials": 8, "successes": 0, "success_rate": 0.0, "requested_trials": 8, "requested_protocol_complete": true, "paper_protocol_complete": false, "suites": {"libero_goal": {"trials": 8, "successes": 0}}}

@@ -1,0 +1,12 @@
+{
+  "checkpoint": "outputs/runs/libero_independent_v1/warmup_end.pt",
+  "step": 1250,
+  "learning_rates": [
+    0.0001,
+    2e-05
+  ],
+  "parameters_finite": true,
+  "input_fingerprints_match": true,
+  "best_validation_flow": 0.7407572746276856,
+  "checkpoint_sha256": "c3635dcd4a2b2799096c0c85081976db74f0708da2593ff5ec7571bc635108c0"
+}

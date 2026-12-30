@@ -1,0 +1,7 @@
+{
+  "event": "finished",
+  "step": 4,
+  "scheduled_steps": 4,
+  "complete_training_schedule": true,
+  "signal_received": false
+}

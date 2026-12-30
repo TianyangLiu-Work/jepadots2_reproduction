@@ -1,0 +1,121 @@
+{
+  "checked_utc": "2026-12-30T04:54:20.810073+00:00",
+  "scope": "all",
+  "passed": true,
+  "training": {
+    "updates": 15000,
+    "validation_epochs": 60,
+    "validation_windows": 160,
+    "best_validation": {
+      "event": "validation",
+      "step": 13750,
+      "flow": 0.4901297688484192,
+      "windows": 160
+    },
+    "checkpoints": {
+      "last": {
+        "step": 15000,
+        "sha256": "85ea7cd81aeacc28692dc56a1de5b87580fdfce45b3dc8fb79996cf5801d4f23"
+      },
+      "best": {
+        "step": 13750,
+        "sha256": "c3365c38e6787a4c8108f9355860ea1266918ee08d8caa143d39c82964a04143"
+      }
+    },
+    "split_sha256": "8dc16f15d943f5e7911dd2d19e8fda76ec8e7e8c1c9adbcbfff92249af2daa1b",
+    "all_checks_passed": true
+  },
+  "main_evaluation": {
+    "trials": 4000,
+    "successes": 3400,
+    "success_rate": 0.85,
+    "suites": {
+      "libero_spatial": {
+        "trials": 1000,
+        "successes": 892
+      },
+      "libero_object": {
+        "trials": 1000,
+        "successes": 986
+      },
+      "libero_goal": {
+        "trials": 1000,
+        "successes": 892
+      },
+      "libero_10": {
+        "trials": 1000,
+        "successes": 630
+      }
+    },
+    "all_checks_passed": true
+  },
+  "paired_evaluation": {
+    "trials": 10,
+    "successes": 9,
+    "all_checks_passed": true
+  },
+  "representation": {
+    "validation_windows": 160,
+    "all_checks_passed": true
+  },
+  "files_sha256": {
+    "/home/tyliu/humanoidRobots/scripts/audit_completed_run.py": "15e36773c987b4fa793a3a959d86e5a01a0f231fcf2ac1d63f9e4caed2d846fc",
+    "outputs/runs/libero_independent_v1/run.json": "64fbff157053fd3e4acdc2d3f5546fbec6cb46b138bd887d8832ac890e41bec8",
+    "outputs/runs/libero_independent_v1/completion.json": "705d3808f3b114f985449ae864f52ebabb218dadaa8f03c1dae2a48acdc3d5c2",
+    "configs/libero_independent_regions.yaml": "c34fe71c12fac4e6e3aa0e6d84d6b51729a6e2b914815831874bcd6a629efaa6",
+    "outputs/runs/libero_independent_v1/source_snapshot/config.yaml": "c34fe71c12fac4e6e3aa0e6d84d6b51729a6e2b914815831874bcd6a629efaa6",
+    "data/protocol/split.json": "8dc16f15d943f5e7911dd2d19e8fda76ec8e7e8c1c9adbcbfff92249af2daa1b",
+    "data/protocol/statistics.json": "8f090675fd8cdb0f9ca6d588c3156d4bf4e2bf87fc0e4b0a646876b642170651",
+    "references/sources.lock.json": "44a239b53b5786fff0d9dc63a30cf5cfe8d874de2b106be376af8f2624092f99",
+    "requirements.lock.txt": "1ccfaf41e9df607fb74dd24d75cc0ddceb240dfbaf1c3991582aa90e42f388aa",
+    "scripts/train.py": "cfbb1023640c4d708c909327e8ef6b1152de7a1d52f8d10ec5adfa0fc2609ef6",
+    "src/jepadots2/__init__.py": "c59f1b6ece19ac8ae0ce388f3edd303daaab903de0de904f556277bf187e377d",
+    "src/jepadots2/config.py": "8649642b656783d6b9e58fc8e92b78f7d48ea260d22e6ab44e906702f0e795d5",
+    "src/jepadots2/data.py": "53bc2a7eebdff7720fb6eff5b46cdbb98d696734f0f0b136f994ff1a18746656",
+    "src/jepadots2/losses.py": "47a42802cde8a31cfed3471ec7b6d20668b27e9558f2a61f73a7cc599a594f1a",
+    "src/jepadots2/model.py": "f0cc8c20df0168f2cbcd5195732ea44d28e42bf259ad8969dc16935bc26c399a",
+    "src/jepadots2/mot.py": "468d69a6d54a4e8578d213512c8d06af037af45020113a263ccbcc4650fe9216",
+    "src/jepadots2/perception.py": "97527537d6944d2cad40b185e1fda5c0e228855d597d4d2ef54dd8ff106fd92c",
+    "src/jepadots2/representation.py": "4d29577d2078fdb71f87a009b1dd0697f6974e15743256e157c3937672585aba",
+    "src/jepadots2/runtime.py": "87bda434429b4e3f9a7fa5c892086c7a7abc637390d16d29113f23ad320a24f5",
+    "data/regions_independent.hdf5": "50a98fa0ecc6495e592f960b3e52863e21865985e26659d095f363416ff6f5b3",
+    "data/protocol/validation_windows.json": "b15bd8caef55d86a81d4a338b4aa7280e4bd20d60fd8d56f3e48376a87cd2505",
+    "outputs/runs/libero_independent_v1/source_snapshot/references/sources.lock.json": "44a239b53b5786fff0d9dc63a30cf5cfe8d874de2b106be376af8f2624092f99",
+    "outputs/runs/libero_independent_v1/source_snapshot/requirements.lock.txt": "1ccfaf41e9df607fb74dd24d75cc0ddceb240dfbaf1c3991582aa90e42f388aa",
+    "outputs/runs/libero_independent_v1/source_snapshot/scripts/train.py": "cfbb1023640c4d708c909327e8ef6b1152de7a1d52f8d10ec5adfa0fc2609ef6",
+    "outputs/runs/libero_independent_v1/source_snapshot/src/jepadots2/__init__.py": "c59f1b6ece19ac8ae0ce388f3edd303daaab903de0de904f556277bf187e377d",
+    "outputs/runs/libero_independent_v1/source_snapshot/src/jepadots2/config.py": "8649642b656783d6b9e58fc8e92b78f7d48ea260d22e6ab44e906702f0e795d5",
+    "outputs/runs/libero_independent_v1/source_snapshot/src/jepadots2/data.py": "53bc2a7eebdff7720fb6eff5b46cdbb98d696734f0f0b136f994ff1a18746656",
+    "outputs/runs/libero_independent_v1/source_snapshot/src/jepadots2/losses.py": "47a42802cde8a31cfed3471ec7b6d20668b27e9558f2a61f73a7cc599a594f1a",
+    "outputs/runs/libero_independent_v1/source_snapshot/src/jepadots2/model.py": "f0cc8c20df0168f2cbcd5195732ea44d28e42bf259ad8969dc16935bc26c399a",
+    "outputs/runs/libero_independent_v1/source_snapshot/src/jepadots2/mot.py": "468d69a6d54a4e8578d213512c8d06af037af45020113a263ccbcc4650fe9216",
+    "outputs/runs/libero_independent_v1/source_snapshot/src/jepadots2/perception.py": "97527537d6944d2cad40b185e1fda5c0e228855d597d4d2ef54dd8ff106fd92c",
+    "outputs/runs/libero_independent_v1/source_snapshot/src/jepadots2/representation.py": "4d29577d2078fdb71f87a009b1dd0697f6974e15743256e157c3937672585aba",
+    "outputs/runs/libero_independent_v1/source_snapshot/src/jepadots2/runtime.py": "87bda434429b4e3f9a7fa5c892086c7a7abc637390d16d29113f23ad320a24f5",
+    "outputs/runs/libero_independent_v1/metrics.jsonl": "1d617fd9bc581d5b15660cac07cece958cd7236fa56080cbc430edf673e0c344",
+    "outputs/runs/libero_independent_v1/last.pt": "85ea7cd81aeacc28692dc56a1de5b87580fdfce45b3dc8fb79996cf5801d4f23",
+    "outputs/runs/libero_independent_v1/best.pt": "c3365c38e6787a4c8108f9355860ea1266918ee08d8caa143d39c82964a04143",
+    "outputs/eval/libero_independent_v1/protocol.json": "59eba25747171dd3648a8f6248ed34d025a38512f73d890c1afc0e39c7a4a48b",
+    "outputs/eval/libero_independent_v1/summary.json": "1b07c0577ac5715df7b4f8de8bc9c96a1338518911f5a2eb2d1feca322091fc5",
+    "outputs/eval/libero_independent_v1/trials.jsonl": "ee834766c65daed15e3a3a3b70da779fcd12c9c624de1c2652e892502966a2ff",
+    "scripts/evaluate_parallel.py": "02f4bd4a8a3841f6ed11d46c214fe13834c4a95f40760763f5f7cd7b6713133f",
+    "src/jepadots2/policy.py": "23457273b90ace7815012da8147d252378a5114f7b5c54c19606823b78d5665f",
+    "outputs/eval/libero_independent_v1_goal_switch/protocol.json": "da6a387ce59cc69052637042c48c48ce0cef367e9d3287a2198abb40db99560a",
+    "outputs/eval/libero_independent_v1_goal_switch/summary.json": "d7e628ae6dd0e7cc2c2cf506b58afe1cedfb92cb375094d637c98e248fe9364a",
+    "outputs/eval/libero_independent_v1_goal_switch/trials.jsonl": "2d34fdd79904268b06939a6b916e5cfde0b12cb8738cae790e874fe0b60b860c",
+    "scripts/evaluate_goal_switch.py": "7c13cc4aa8e9be0d5276abb4df177b58c125a2f6e86f9582290b1440c7c6300f",
+    "scripts/annotate_regions.py": "5636ee8272abbf62e38d28d33bc3bcfd33b88d23daf0cdafd5f203e309f90808",
+    "outputs/eval/libero_independent_v1_goal_switch/start_0_plate.npz": "f451bb634418539d18f46d1cd1449b68d25fa93920e33ca3d4a21714de650c35",
+    "outputs/eval/libero_independent_v1_goal_switch/start_0_stove.npz": "34477310f319f923fffb9a87904c0a2dba197a7173dc84ff71ce4495dc9b0001",
+    "outputs/eval/libero_independent_v1_goal_switch/start_1_plate.npz": "b4ac96c540d5bc0d67bcdc3d9871aae43c6d6ad72aa96dd8201de0bcf1301411",
+    "outputs/eval/libero_independent_v1_goal_switch/start_1_stove.npz": "89f657ab4826570bffaad30d61555b77bcd625c6829528b3aa14b6d3ad6e5789",
+    "outputs/eval/libero_independent_v1_goal_switch/start_2_plate.npz": "6fb1fbc40d714a0265aa7ba455b44575305a326c3c1667d13f0cda9a366b922b",
+    "outputs/eval/libero_independent_v1_goal_switch/start_2_stove.npz": "724561410605709b4194e1872530bde1225b503e614478f2450b234de85a49e5",
+    "outputs/eval/libero_independent_v1_goal_switch/start_3_plate.npz": "2d16b0ab32a99548088c1e6bd5d509d359f3b11e484f71bb0c77a88d8816a16d",
+    "outputs/eval/libero_independent_v1_goal_switch/start_3_stove.npz": "cbb4705a22b80934b463dba3bb059f1f688d2ab2604c7184efc7571a13f6d9e7",
+    "outputs/eval/libero_independent_v1_goal_switch/start_4_plate.npz": "6b1a1e21899b41dc7ba2a11bc5422b3b3545a68822e7f2b802f796d745168daa",
+    "outputs/eval/libero_independent_v1_goal_switch/start_4_stove.npz": "2306fb46fadab53ad4b08ea34b7c0e80e45feb9f49238f0b176fda65c3e76d81",
+    "outputs/eval/libero_independent_v1_representation/summary.json": "15f309db9d76319213a51d81c8c00b6dc93d6291983efdf98709e1485b556818",
+    "outputs/eval/libero_independent_v1_representation/latents.npz": "efd3a061a5e28f14cc7f7c4666756b6cbe01ab8b80852043e8b97f80c80fa4fa"
+  }
+}

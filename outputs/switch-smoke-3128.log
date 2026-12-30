@@ -1,0 +1,13 @@
+[robosuite WARNING] No private macro file found! (macros.py:53)
+[robosuite WARNING] It is recommended to use a private macro file (macros.py:54)
+[robosuite WARNING] To setup, run: python /home/tyliu/humanoidRobots/.venv/lib/python3.11/site-packages/robosuite/scripts/setup_macros.py (macros.py:55)
+Gym has been unmaintained since 2022 and does not support NumPy 2.0 amongst other critical functionality.
+Please upgrade to Gymnasium, the maintained drop-in replacement of Gym, or contact the authors of your software and request that they upgrade.
+Users of this version of Gym should be able to simply replace 'import gym' with 'import gymnasium as gym' in the vast majority of cases.
+See the migration guide at https://gymnasium.farama.org/introduction/migration_guide/ for additional information.
+/data/conda_envs/superweight/lib/python3.11/contextlib.py:105: FutureWarning: `torch.backends.cuda.sdp_kernel()` is deprecated. In the future, this context manager will be removed. Please see `torch.nn.attention.sdpa_kernel()` for the new context manager, with updated signature.
+  self.gen = func(*args, **kwds)
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+{"start_id": 0, "destination": "plate", "instruction": "put the bowl on the plate", "seed": 0, "initial_observation_sha256": "0b07ac791f6f9f00724ee854736fb6d0c8e8c5b898623255d524f98ad3f09795", "success": false, "steps": 2, "initial_goal_attention_mass": 0.20081359148025513, "requested_region_patches": 48}
+{"start_id": 0, "destination": "stove", "instruction": "put the bowl on the stove", "seed": 0, "initial_observation_sha256": "0b07ac791f6f9f00724ee854736fb6d0c8e8c5b898623255d524f98ad3f09795", "success": false, "steps": 2, "initial_goal_attention_mass": 0.4228065609931946, "requested_region_patches": 97}
+{"trials": 2, "successes": 0, "full_paired_protocol": false, "mean_action_sequence_l2": 0.004791940096765757, "mean_goal_attention_mass": {"plate": 0.20081359148025513, "stove": 0.4228065609931946}, "pairs": [{"start_id": 0, "action_sequence_l2": 0.004791940096765757, "physical_max_abs": 0.0, "world_prediction_max_abs": 0.0}], "excluded_from_main_4000_trials": true}

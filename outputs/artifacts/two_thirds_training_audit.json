@@ -1,0 +1,35 @@
+{
+  "checked_utc": "2026-12-26T03:36:32.684354+00:00",
+  "checkpoint": "outputs/runs/libero_independent_v1/two_thirds_training.pt",
+  "checkpoint_sha256": "6169b18e2d46f04b07eb7530c7a5c27848e0e51a5c219b6c1e355ce93f8db871",
+  "checkpoint_step": 10000,
+  "last_observed_step": 10016,
+  "updates_continuous": true,
+  "all_logged_losses_and_gradients_finite": true,
+  "validation_epochs": 40,
+  "windows_per_validation": 160,
+  "last_validation": {
+    "event": "validation",
+    "step": 10000,
+    "flow": 0.5011352837085724,
+    "windows": 160
+  },
+  "best_validation": {
+    "event": "validation",
+    "step": 10000,
+    "flow": 0.5011352837085724,
+    "windows": 160
+  },
+  "best_checkpoint_sha256": "21addcfce272b4154bcd82a935c683f78f8b96aff403711e4b708d52a2ad4443",
+  "best_checkpoint_matches_validation": true,
+  "checkpoint_parameters_finite": true,
+  "input_fingerprints_match": true,
+  "median_recent_step_seconds": 4.689060141099617,
+  "estimated_remaining_update_hours": 6.491743262011247,
+  "learning_rates": [
+    2.923964150357644e-05,
+    5.847928300715289e-06
+  ],
+  "best_checkpoint": "outputs/runs/libero_independent_v1/two_thirds_best.pt",
+  "snapshot_model_parameters_match_best": true
+}

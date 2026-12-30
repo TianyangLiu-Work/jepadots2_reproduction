@@ -1,0 +1,80 @@
+{
+  "updated_utc": "2026-12-27T06:39:29.538431+00:00",
+  "full_training": true,
+  "full_evaluation": true,
+  "full_paired_evaluation": true,
+  "representation_diagnostics_complete": true,
+  "selected_checkpoint_matches": true,
+  "raw_evidence_audit_verified": true,
+  "main_experiment_complete": true,
+  "training_updates": 15000,
+  "evaluation": {
+    "trials": 4000,
+    "successes": 3400,
+    "success_rate": 0.85,
+    "requested_trials": 4000,
+    "requested_protocol_complete": true,
+    "paper_protocol_complete": true,
+    "suites": {
+      "libero_spatial": {
+        "trials": 1000,
+        "successes": 892
+      },
+      "libero_object": {
+        "trials": 1000,
+        "successes": 986
+      },
+      "libero_goal": {
+        "trials": 1000,
+        "successes": 892
+      },
+      "libero_10": {
+        "trials": 1000,
+        "successes": 630
+      }
+    }
+  },
+  "paired": {
+    "trials": 10,
+    "successes": 9,
+    "full_paired_protocol": true,
+    "mean_action_sequence_l2": 0.777106523513794,
+    "mean_goal_attention_mass": {
+      "plate": 0.9713901519775391,
+      "stove": 1.1081986994732063e-09
+    },
+    "pairs": [
+      {
+        "start_id": 0,
+        "action_sequence_l2": 0.8230717182159424,
+        "physical_max_abs": 0.0,
+        "world_prediction_max_abs": 0.0
+      },
+      {
+        "start_id": 1,
+        "action_sequence_l2": 0.7739934921264648,
+        "physical_max_abs": 0.0,
+        "world_prediction_max_abs": 0.0
+      },
+      {
+        "start_id": 2,
+        "action_sequence_l2": 0.657936692237854,
+        "physical_max_abs": 0.0,
+        "world_prediction_max_abs": 0.0
+      },
+      {
+        "start_id": 3,
+        "action_sequence_l2": 0.7946951985359192,
+        "physical_max_abs": 0.0,
+        "world_prediction_max_abs": 0.0
+      },
+      {
+        "start_id": 4,
+        "action_sequence_l2": 0.8358355164527893,
+        "physical_max_abs": 0.0,
+        "world_prediction_max_abs": 0.0
+      }
+    ],
+    "excluded_from_main_4000_trials": true
+  }
+}

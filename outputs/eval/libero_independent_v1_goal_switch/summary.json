@@ -1,0 +1,43 @@
+{
+  "trials": 10,
+  "successes": 9,
+  "full_paired_protocol": true,
+  "mean_action_sequence_l2": 0.777106523513794,
+  "mean_goal_attention_mass": {
+    "plate": 0.9713901519775391,
+    "stove": 1.1081986994732063e-09
+  },
+  "pairs": [
+    {
+      "start_id": 0,
+      "action_sequence_l2": 0.8230717182159424,
+      "physical_max_abs": 0.0,
+      "world_prediction_max_abs": 0.0
+    },
+    {
+      "start_id": 1,
+      "action_sequence_l2": 0.7739934921264648,
+      "physical_max_abs": 0.0,
+      "world_prediction_max_abs": 0.0
+    },
+    {
+      "start_id": 2,
+      "action_sequence_l2": 0.657936692237854,
+      "physical_max_abs": 0.0,
+      "world_prediction_max_abs": 0.0
+    },
+    {
+      "start_id": 3,
+      "action_sequence_l2": 0.7946951985359192,
+      "physical_max_abs": 0.0,
+      "world_prediction_max_abs": 0.0
+    },
+    {
+      "start_id": 4,
+      "action_sequence_l2": 0.8358355164527893,
+      "physical_max_abs": 0.0,
+      "world_prediction_max_abs": 0.0
+    }
+  ],
+  "excluded_from_main_4000_trials": true
+}

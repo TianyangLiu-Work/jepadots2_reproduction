@@ -1,0 +1,14 @@
+{
+  "trials": 1,
+  "successes": 0,
+  "success_rate": 0.0,
+  "requested_trials": 1,
+  "requested_protocol_complete": true,
+  "paper_protocol_complete": false,
+  "suites": {
+    "libero_goal": {
+      "trials": 1,
+      "successes": 0
+    }
+  }
+}
